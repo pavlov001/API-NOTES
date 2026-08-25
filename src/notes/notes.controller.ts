@@ -23,6 +23,7 @@ export class NoteController {
     @Get('user-notes')
     getUserNotes(@Req() req) {
         const userId = req.user.sub;
+        console.log()
         return this.notesService.findUserNotes(userId);
     }
 
